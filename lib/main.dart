@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_laravel_small_shop/screens/HomeScreen.dart';
+import 'package:flutter_laravel_small_shop/screens/auth/LoginScreen.dart';
+import 'package:flutter_laravel_small_shop/screens/auth/RegisterScreen.dart';
 import 'package:provider/provider.dart';
 import 'package:flutter_laravel_small_shop/provider/UiProvider.dart';
 import 'package:flutter_laravel_small_shop/screens/SettingsScreen.dart';
@@ -29,6 +32,7 @@ class MyApp extends StatelessWidget {
                 colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
                 useMaterial3: true,
               ),
+              // home: LoginScreen(title: 'Login'),
               home: SettingsScreen(title: 'Settings'),
             );
       }),

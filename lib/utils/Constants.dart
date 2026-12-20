@@ -11,4 +11,6 @@ class Constants {
   static const String USER_ROUTE = "/user";
 
   static const String REGISTER_ROUTE = "/register";
+
+  static const String CATEGORY_ROUTE = "/categories";
 }
